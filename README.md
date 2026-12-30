@@ -25,6 +25,7 @@ I made these for myself and now anyone can use them. It's an **open beta**, so t
 | | [Stream Marks](#stream-marks) | Marks moments while you record and turns them into clips |
 | | [Songs and beat markers](#songs-and-beat-markers) | Your music by tempo, and markers on the beat |
 | | [Asset shelf](#asset-shelf) | One search for your sounds, overlays and presets |
+| | [Soundbites](#soundbites) | Cuts sounds out of YouTube videos for your soundboard |
 | | [CS2 demo highlights](#cs2-demo-highlights) | Finds multi-kills and clutches in a demo |
 | | [Editing helpers](#premiere-after-effects-and-resolve) | Silence cutting, relinking, new projects and cleanup |
 
@@ -179,6 +180,18 @@ If you pause recordings, press **Connect to OBS** so the times stay right.
 
 Add the folders with your sounds, overlays, pictures, colour looks, presets and fonts, and search them all at once. Double-click copies a file, ready to paste. In Premiere and After Effects you can drag from the **Assets** tab of the TeXi panel.
 
+## Soundbites
+
+![Choosing a part of a video](images/soundbites.jpg)
+
+1. The first time, install the free program [yt-dlp](https://github.com/yt-dlp/yt-dlp). The page shows the command to copy.
+2. Paste a link to a YouTube video, short or clip and press **Get sound**. With a clip link, your clip is already selected.
+3. Drag across the sound to choose a part, then drag its yellow edges. Scroll to zoom, and press Space to hear it.
+4. Name it and press **Save MP3**. It's saved in a `Soundbites` folder on your PC, about as loud as your other soundbites.
+5. For Voicemod, press **Show in folder** and drag the file onto your soundboard, or choose **Add > Upload Sounds** there. It takes up to 8 minutes per sound.
+
+YouTube's terms generally don't allow downloading, and sounds belong to whoever made them. Only use what you're allowed to.
+
 ## CS2 demo highlights
 
 ![Highlights of a CS2 demo](images/demos.jpg)
@@ -212,10 +225,11 @@ TeXi Hub looks for updates by itself. When **Update ready** appears at the top, 
 
 ## Your data
 
-Your clips, recordings, songs and teams stay on your PC. TeXi Hub goes online for these things only:
+Your clips, recordings, songs, soundbites and teams stay on your PC. TeXi Hub goes online for these things only:
 
 - checking for and downloading updates from GitHub
 - downloading the speech model, the first time you use captions
+- YouTube, when you get a sound with Soundbites
 - Steam profile pictures, for players you gave a Steam ID (you can turn this off)
 - VDO.Ninja cameras, if you add one
 
@@ -238,12 +252,13 @@ Everything you add is saved in the TeXi Hub folder. Uninstalling keeps it.
 | No live CS2 data | Press **Connect** on Game data, restart CS2, and spectate or watch a demo |
 | Clips are missing | Check the recorder and its folder in TeXi Suite's **Settings** |
 | Captions are slow | They run on your processor, so long clips take a while |
+| Soundbites can't get a sound | Update yt-dlp in Terminal: `winget upgrade yt-dlp.yt-dlp` |
 | Stream Deck keys are grey | Open TeXi Cast |
 
 Still stuck? [Open an issue](https://github.com/1TeXi1/texi-hub/issues) and say what you did, what happened and which version you have.
 
 ## Credits
 
-[ffmpeg](https://ffmpeg.org) (GPL), [Beat This!](https://github.com/CPJKU/beat_this) from Johannes Kepler University Linz (MIT), flag-icons (MIT), the Hexaza icon pack by Piotezaza (MIT), and the Kanit font (SIL Open Font License).
+[ffmpeg](https://ffmpeg.org) (GPL), [Beat This!](https://github.com/CPJKU/beat_this) from Johannes Kepler University Linz (MIT), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (installed separately), flag-icons (MIT), the Hexaza icon pack by Piotezaza (MIT), and the Kanit font (SIL Open Font License).
 
-TeXi Hub isn't connected to Valve, Riot Games, Ubisoft, Psyonix, SteelSeries, NVIDIA, Medal, Overwolf, OBS, Elgato, Adobe or Blackmagic Design.
+TeXi Hub isn't connected to Valve, Riot Games, Ubisoft, Psyonix, SteelSeries, NVIDIA, Medal, Overwolf, OBS, Elgato, Adobe, Blackmagic Design, YouTube or Voicemod.
