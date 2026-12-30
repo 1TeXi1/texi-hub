@@ -24,7 +24,7 @@ I made these for myself and now anyone can use them. It's an **open beta**, so t
 | | [Montage](#montage) | Puts the big moments of your clips on the beat of a song |
 | | [Stream Marks](#stream-marks) | Marks moments while you record and turns them into clips |
 | | [Songs and beat markers](#songs-and-beat-markers) | Your music by tempo, and markers on the beat |
-| | [Asset shelf](#asset-shelf) | One search for your sounds, overlays and presets |
+| | [Asset shelf](#asset-shelf) | Your sounds, overlays, presets and LUTs, sorted by software |
 | | [Soundbites](#soundbites) | Cuts sounds out of YouTube videos for your soundboard |
 | | [CS2 demo highlights](#cs2-demo-highlights) | Finds multi-kills and clutches in a demo |
 | | [Editing helpers](#premiere-after-effects-and-resolve) | Silence cutting, relinking, new projects and cleanup |
@@ -180,6 +180,18 @@ If you pause recordings, press **Connect to OBS** so the times stay right.
 
 Add the folders with your sounds, overlays, pictures, colour looks, presets and fonts, and search them all at once. Double-click copies a file, ready to paste. In Premiere and After Effects you can drag from the **Assets** tab of the TeXi panel.
 
+**Sorted by software.** Everything is grouped by what it's made for: Premiere Pro, After Effects, DaVinci Resolve, Photoshop, Illustrator, or any editor. Pick one at the top to see only that. The preview says how to use each file.
+
+**Folders and Envato packs.** The menu next to the search box shows one folder at a time. Packs downloaded from Envato are recognised by their name and get their own entry. Zip files aren't opened, so unpack a download first.
+
+**Template parts.** Pictures and videos that only belong to a template are hidden, so they don't bury everything else. **Show template parts** brings them back.
+
+### Compare colour looks
+
+![Colour looks on the same photo](images/looks.jpg)
+
+Every colour look (LUT) is shown on the same photo, with skin tones, colours and greys below it. In the preview, drag across the photo to see it with and without the look. Looks made for log footage get a note when their name or folder says so, because they look too strong on normal video.
+
 ## Soundbites
 
 ![Choosing a part of a video](images/soundbites.jpg)
@@ -223,6 +235,14 @@ The panel adds beat markers, cuts silence, relinks moved files and holds your as
 
 TeXi Hub looks for updates by itself. When **Update ready** appears at the top, click it. Your teams, clips and settings stay, and it won't start while something is in use. Only updates signed by me are accepted, and the previous version comes back if a new one doesn't open.
 
+Version numbers have three parts, for example **0.10.03**:
+
+| Part | Meaning |
+| --- | --- |
+| **0** | 0 is the beta, 1 is the full version |
+| **10** | Goes up with major updates |
+| **03** | Goes up with minor updates |
+
 ## Your data
 
 Your clips, recordings, songs, soundbites and teams stay on your PC. TeXi Hub goes online for these things only:
@@ -259,6 +279,6 @@ Still stuck? [Open an issue](https://github.com/1TeXi1/texi-hub/issues) and say 
 
 ## Credits
 
-[ffmpeg](https://ffmpeg.org) (GPL), [Beat This!](https://github.com/CPJKU/beat_this) from Johannes Kepler University Linz (MIT), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (installed separately), flag-icons (MIT), the Hexaza icon pack by Piotezaza (MIT), and the Kanit font (SIL Open Font License).
+[ffmpeg](https://ffmpeg.org) (GPL), [Beat This!](https://github.com/CPJKU/beat_this) from Johannes Kepler University Linz (MIT), [yt-dlp](https://github.com/yt-dlp/yt-dlp) (installed separately), flag-icons (MIT), the Hexaza icon pack by Piotezaza (MIT), the Kanit font (SIL Open Font License), and a [photo of longtail boats](https://www.rawpixel.com/image/6040652/photo-image-public-domain-trees-nature) from rawpixel (CC0).
 
 TeXi Hub isn't connected to Valve, Riot Games, Ubisoft, Psyonix, SteelSeries, NVIDIA, Medal, Overwolf, OBS, Elgato, Adobe, Blackmagic Design, YouTube or Voicemod.
